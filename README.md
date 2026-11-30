@@ -70,3 +70,7 @@ git clone https://github.com/studio-js/house-tone.git .claude/skills/house-tone
 지적받은 문장을 기준으로 고치는 절차로 만들었습니다. 전에는 검사 스크립트를 통과한 교안에서도 AI 어투가 반복해서 지적됐습니다. 외부 윤문 스킬은 이 과정에서 정한 용어와 맞지 않는 표현을 넣는 일이 있었습니다.
 
 `references/general-patterns.md` 는 humanize-korean(MIT License, Copyright (c) 2026 epoko77-ai)의 문서에서 교안에 맞는 패턴과 처방을 골라 옮긴 것입니다. 자세한 내용은 NOTICE에 있습니다.
+
+## 라이선스
+
+MIT License입니다. 전문은 `LICENSE` 에 있습니다. 참고한 외부 프로젝트의 고지는 `NOTICE` 에 있습니다.
